@@ -112,9 +112,6 @@ All figures quoted throughout this README were computed independently in Python/
 └── .gitignore
 ```
 
-## 📃 License
-
-This project is licensed under the MIT License — see the LICENSE file for details.
 
 ## ✍️ Author
 
